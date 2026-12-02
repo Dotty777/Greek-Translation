@@ -55,7 +55,7 @@
 
 **7:25** and Raphe, his sons; Saraph and Thalees were his sons; Thaen was his son.
 
-**7:26** To Gedson his son, Jeeth was his son, Zemma was his son,
+**7:26** To Laddan his son, the sons of Amioueid, the sons of Eleimasai,
 
 **7:27** the sons of Nun, the sons of Joshua, his sons.
 
